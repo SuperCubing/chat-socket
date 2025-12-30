@@ -1,0 +1,12 @@
+.messageBox {
+    width: 75%;
+    height: 10%;
+
+    background-color: aliceblue;
+    
+    border-radius: 20px;
+    border-color: black;
+    border-style: solid;
+
+    padding: 10px;
+}
