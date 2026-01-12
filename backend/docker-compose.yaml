@@ -1,0 +1,6 @@
+services:
+  chat-socket-backend:
+    image: chat-socket-backend:latest
+    container_name: chat-socket-backend
+    ports:
+      - "5000:5000"

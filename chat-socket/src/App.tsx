@@ -9,7 +9,7 @@ export interface Message {
     message: string;
 }
 
-const socket = io("https://unproctored-nabobically-tomas.ngrok-free.dev", { transports: ["websocket"] });
+const socket = io("chat-socket-backend.234123812.xyz", { transports: ["websocket"] });
 
 function App() {
   // const [count, setCount] = useState(0)
